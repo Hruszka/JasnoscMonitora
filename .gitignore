@@ -1,0 +1,4 @@
+.DS_Store
+ustawienia-poczatkowe.txt
+kolory/*
+!kolory/generuj.py
