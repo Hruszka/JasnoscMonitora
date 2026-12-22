@@ -258,6 +258,7 @@ final class Sterownik {
       guard ddc.polacz(ekran), ddc.jasnosc() != nil else { nieOdpowiada(); return }
       ddc.zapamietaj(ekran)
       if kolor >= 0, ekran.znany { ddc.ustawKolor(kolory[kolor]) }
+      if obraz >= 0, ekran.znany { ustawProfil(obrazy[obraz].profil) }
       biezaca = ddc.jasnosc()
       if biezaca == nil { nieOdpowiada(); return }
       porazki = 0
